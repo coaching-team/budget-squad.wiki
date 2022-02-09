@@ -25,7 +25,7 @@ upstream        https://github.com/coaching-team/budget-squad.git (push)
 
 TO ADD: Make sure your forked repository is up to date
 
-1. Create a branch in your forked repository using the checkout command with the -b flag to create a new branch. Your branch name should have the task key at the beginning then 1-3 words to describe the task. If it's a bug fix, the first word should be bug.
+1. Create a branch in your forked repository using the checkout command with the -b flag to create a new branch. Your branch name should have the task key at the beginning then 1-10 words to describe the task. If it's a bug fix, the first word should be bug.
 ```
 git checkout -b BUD-5-bug-broken-links
 ```
