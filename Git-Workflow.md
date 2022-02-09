@@ -23,6 +23,8 @@ upstream        https://github.com/coaching-team/budget-squad.git (push)
 
 ## When You're Working on a Task
 
+TO ADD: Make sure your forked repository is up to date
+
 1. Create a branch in your forked repository using the checkout command with the -b flag to create a new branch. Your branch name should have the task key at the beginning then 1-3 words to describe the task. If it's a bug fix, the first word should be bug.
 ```
 git checkout -b BUD-5-bug-broken-links
@@ -49,3 +51,8 @@ git push origin BUD-5-bug-broken-links
 7. Wait for the pull request to be reviewed
 8. If the review asks for any changes, make the changes on your branch on your forked repository, commit and push them
 9. When the reviewer accepts your change, the changes will be merged into the main branch on the original repository
+10. Go back to the main branch and delete the branch for that task
+```
+git checkout main
+git branch -d BUD-5-bug-broken-links
+```
