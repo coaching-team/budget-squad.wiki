@@ -21,7 +21,7 @@ upstream        https://github.com/coaching-team/budget-squad.git (fetch)
 upstream        https://github.com/coaching-team/budget-squad.git (push)
 ```
 
-## When You Start a Task
+## When You're Working on a Task
 
 1. Create a branch in your forked repository using the checkout command with the -b flag to create a new branch. Your branch name should have the task key at the beginning then 1-3 words to describe the task. If it's a bug fix, the first word should be bug.
 ```
@@ -37,7 +37,8 @@ git commit -m "BUD-5 fixed broken home link"
 ```
 git push origin BUD-5-bug-broken-links
 ```
-(If you use the `-u` flag you don't have to put in `origin BUD-5-bug-broken-links` in later pushes while working on this task)
+> (If you use the `-u` flag you don't have to put in `origin BUD-5-bug-broken-links` in later pushes while working on this task)
+
 5. When you are finished, go to your forked repository page on GitHub and click the "Compare & pull request" button.
 6. Give a clear pull request description that includes any relevant details needed by the person reviewing the pull request to understand your changes. Some examples of what to include: 
     * The purpose of the code change, ex: "This fixes broken links in the footer"
