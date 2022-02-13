@@ -1,3 +1,6 @@
+---------------- UNDER CONSTRUCTION ----------------
+
+
 ## To Get Started
 
 1. Fork the Budget Squad repository by clicking the Fork button at https://github.com/coaching-team/budget-squad and saving the fork to your own GitHub account.
